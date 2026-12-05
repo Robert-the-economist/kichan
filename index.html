@@ -39,10 +39,9 @@
 			border-bottom: 1px solid var(--line);
 		}
 		.avatar {
-			width: 260px;
+			width: 220px;
 			max-width: 100%;
-			aspect-ratio: 1 / 1;
-			object-fit: cover;
+			height: auto;            /* 사진 전체를 원래 비율대로 표시 */
 			border-radius: 4px;
 			display: block;
 			margin: 0 auto 20px;
@@ -121,7 +120,7 @@
 
 		@media (max-width: 480px) {
 			body { font-size: 16px; }
-			.avatar { width: 220px; }
+			.avatar { width: 180px; }
 			header h1 { font-size: 1.8rem; }
 		}
 	</style>
